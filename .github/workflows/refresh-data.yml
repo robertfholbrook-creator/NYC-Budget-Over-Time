@@ -1,0 +1,31 @@
+name: Refresh budget data
+# Looks for new City releases on the 20th of each month, after new price data is published. The build stops, and nothing is published, if any total fails to match.
+on:
+  schedule:
+    - cron: "17 11 20 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Capital payments from Checkbook NYC
+        continue-on-error: true   # if Checkbook NYC is down, use the saved payments
+        run: python scripts/fetch_checkbook.py
+      - name: Build and check
+        run: python scripts/build_data.py
+      - name: Publish changes
+        run: |
+          git add docs/data data/processed
+          if git diff --cached --quiet; then echo "No new figures"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh budget data"
+          git push

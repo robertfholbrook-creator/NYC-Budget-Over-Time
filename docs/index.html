@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYC Budget Over Time | Build Upstream Solutions</title>
+<meta name="description" content="How New York City's operating and capital budgets have changed since fiscal year 2002, by agency and program, with the share the City must pay and the history of budget cuts.">
+<link rel="canonical" href="https://buildupstreamsolutions.com/nyc-budget-over-time/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Build Upstream Solutions">
+<meta property="og:title" content="NYC budget over time">
+<meta property="og:description" content="How New York City's operating and capital budgets have changed since fiscal year 2002, by agency and program.">
+<meta property="og:url" content="https://buildupstreamsolutions.com/nyc-budget-over-time/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://buildupstreamsolutions.com/images/nyc-budget-over-time-link.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Bar chart of New York City spending by fiscal year since 2002">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/build-upstream-mark-ink.svg" type="image/svg+xml">
+<link rel="preload" href="assets/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="https://buildupstreamsolutions.com/" target="_top"><img src="assets/build-upstream-horizontal-ink.svg" alt="Build Upstream Solutions" width="210" height="34"></a>
+  <a class="back" href="https://buildupstreamsolutions.com/#toolbox" target="_top">Toolbox</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>New York City's budget <span class="hl">over time</span></h1>
+  <p class="lede" id="lede">The City of New York keeps two budgets. The operating budget pays for a year of services. The capital budget pays for buildings, bridges, water mains and other lasting assets.</p>
+  <noscript><p class="err">This tool needs JavaScript to draw its charts. The figures come from <a href="https://opendata.cityofnewyork.us/">NYC Open Data</a>.</p></noscript>
+</div></div>
+
+<nav class="tabs" id="tabs" aria-label="Budget sections"><div class="tabbar"><div class="wrap">
+  <p class="pick" id="pick">Choose one of three sections to read</p>
+  <div class="picks" role="tablist" aria-labelledby="pick">
+  <button role="tab" id="t-operating" aria-controls="p-operating" data-tab="operating" aria-labelledby="n-operating" aria-describedby="d-operating" aria-selected="true"><b id="n-operating">Operating budget</b><span id="d-operating">What the City spends each year on services, by cost group and by agency.</span></button>
+  <button role="tab" id="t-capital" aria-controls="p-capital" data-tab="capital" aria-labelledby="n-capital" aria-describedby="d-capital" aria-selected="false" tabindex="-1"><b id="n-capital">Capital budget</b><span id="d-capital">What the City plans, commits and pays for buildings, bridges and other lasting assets.</span></button>
+  <button role="tab" id="t-history" aria-controls="p-history" data-tab="history" aria-labelledby="n-history" aria-describedby="d-history" aria-selected="false" tabindex="-1"><b id="n-history">Shocks and savings</b><span id="d-history">Events that changed the budget, and the City's savings programs.</span></button>
+</div></div></div></nav>
+
+<div class="wrap layout">
+<main>
+<div id="p-operating" role="tabpanel" aria-labelledby="n-operating">
+  <section class="panel" id="s-total">
+    <h2>Operating spending by year</h2>
+    <p class="say" id="total-say"></p>
+    <p class="ft" id="realname" style="margin-top:20px"></p>
+    <div class="legend" id="total-legend"></div>
+    <div class="fig" id="c-total"></div>
+    <div id="evbox"></div>
+    <p class="src" id="total-src"></p>
+    <details class="tbl"><summary>Show these figures as a table</summary><div class="scroll" id="tb-total" tabindex="0"></div></details>
+  </section>
+
+  <section class="panel" id="s-rev">
+    <h2>Revenue by year</h2>
+    <p class="say" id="rev-say"></p>
+    <p class="ft" id="rev-ft" style="margin-top:20px"></p>
+    <div class="legend" id="rev-legend"></div>
+    <div class="fig" id="c-rev"></div>
+    <p class="src" id="rev-src"></p>
+    <details class="tbl"><summary>Show these figures as a table</summary><div class="scroll" id="tb-rev" tabindex="0"></div></details>
+  </section>
+
+  <section class="panel" id="s-control">
+    <h2>What the City must pay, and what it can change</h2>
+    <p class="say" id="control-say"></p>
+    <div class="bar"><div><label for="yr">Fiscal year</label><select id="yr"></select></div></div>
+    <div class="hundred">
+      <div>
+        <p class="ft" id="waf-t"></p>
+        <div class="waffle" id="waffle" role="img"></div>
+        <p class="wcap">Each square is 1% of the total budget for that year. Select a cost on the list to see its squares and the reason for its group.</p>
+        <p class="ft" style="margin-top:28px">Share of each budget</p>
+        <div class="fig" id="c-share"></div>
+      </div>
+      <div id="groups"></div>
+    </div>
+    <p class="src">Source: NYC Office of Management and Budget (OMB), <a href="https://data.cityofnewyork.us/d/mwzb-yiwb">Expense Budget</a>, adopted budgets. Groups assigned by Build Upstream Solutions from the sources named under each cost. Payments between City agencies are excluded.</p>
+    <details class="tbl"><summary>Show these figures as a table</summary><div class="scroll" id="tb-control" tabindex="0"></div></details>
+  </section>
+
+  <section class="panel" id="s-agency">
+    <div id="agency"></div>
+  </section>
+</div>
+
+<div id="p-capital" role="tabpanel" aria-labelledby="n-capital" hidden>
+  <section class="panel" id="s-cap">
+    <h2>Planned, committed and paid</h2>
+    <p class="say" id="cap-say"></p>
+    <div class="defs">
+      <div style="--c:var(--part)"><h4>Planned</h4><p>The amount agencies are authorized to commit in the year, from each autumn's Capital Commitment Plan.</p></div>
+      <div style="--c:var(--req)"><h4>Committed</h4><p>Contracts awarded and registered with the City Comptroller in the year.</p></div>
+      <div style="--c:var(--flex)"><h4>Paid</h4><p>Cash paid in the year, often on contracts signed in earlier years.</p></div>
+    </div>
+    <div class="why" id="cap-why">
+      <h3>How the plan differs from the budget</h3>
+      <p>The capital budget is legal permission to spend. The City Council adopts it each year, and it sets the most that agencies may spend on each budget line. Money that is not committed by the end of the year can be approved again for the next one.</p>
+      <p>The Planned line shows the Capital Commitment Plan, which is the City's schedule for using that permission. It lists the contracts agencies are authorized to sign each year, project by project. It can include money approved in earlier years.</p>
+      <p id="cap-latest"></p>
+      <p class="src">Sources: OMB, <a href="https://data.cityofnewyork.us/d/46m8-77gv">capital budget</a> and <a id="cap-latest-src" href="https://data.cityofnewyork.us/d/2cmn-uidm">latest capital plan</a>; City Council Finance Division, <a href="https://council.nyc.gov/budget/wp-content/uploads/sites/54/2021/03/FY22-Preliminary-Capital-Budget-and-Committment-Plan-Overview.pdf">2021 capital overview</a>, pages 1 and 2; New York City Charter, sections 219 and 254.</p>
+    </div>
+    <div class="bar"><div><label for="capcat">Type of project</label><select id="capcat"></select></div></div>
+    <p class="ft" id="cap-ft" style="margin-top:20px"></p>
+    <div class="legend" id="cap-legend"></div>
+    <div class="fig" id="c-cap"></div>
+    <p class="src" id="cap-note"></p>
+    <p class="src" id="cap-src"></p>
+    <details class="tbl"><summary>Show these figures as a table</summary><div class="scroll" id="tb-cap" tabindex="0"></div></details>
+  </section>
+  <section class="panel" id="s-capcat"><div id="capcats"></div></section>
+</div>
+
+<div id="p-history" role="tabpanel" aria-labelledby="n-history" hidden>
+  <section class="panel" id="s-events">
+    <h2>Shocks that changed the budget</h2>
+    <p class="say">Section 258 of the City Charter bars the City from ending a fiscal year with a deficit, apart from withdrawals from its rainy day fund. When revenue falls or costs rise, the City must raise revenue, cut spending or draw on reserves.</p>
+    <ol class="tl" id="tl"></ol>
+  </section>
+  <section class="panel" id="s-savings">
+    <h2>Savings programs</h2>
+    <p class="say">The City asks agencies to find savings during most budget cycles. The program has been called the Program to Eliminate the Gap (PEG), the Citywide Savings Program and the Savings Program. Select a plan to see the agencies and actions in it.</p>
+    <div class="bar"><div><span class="lab" id="l-sy">Savings expected in</span><div class="seg" id="sy" role="group" aria-labelledby="l-sy"><button data-v="0" aria-pressed="true">The current year</button><button data-v="1" aria-pressed="false">The next year</button></div></div><div><label for="plan">Budget plan</label><select id="plan"></select></div></div>
+    <div class="fig" id="c-sav"></div>
+    <p class="src">Sources: OMB, <a href="https://data.cityofnewyork.us/d/e64w-ctmw">Financial Plan Initiatives</a>, February 2018 onward; OMB PEG reports, 2010 to 2013. No comparable source was found for the years between. City funds only. Plans are not added together, because some entries reverse earlier savings. The short descriptions of each type of action are this tool's plain-language reading.</p>
+    <div id="plandetail"></div>
+  </section>
+</div>
+</main>
+
+<div class="sides">
+<aside class="side" aria-label="How the budget is made"><details open id="sidebox"><summary class="m">How the budget is made</summary><div class="in">
+  <h2 class="d">How the budget is made</h2>
+  <p>The fiscal year runs from July 1 to June 30 and is named for the year it ends.</p>
+  <div class="now" id="now"></div>
+  <div id="steps"></div>
+  <p class="src">Source: <a href="https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCcharter/0-0-0-1">New York City Charter</a>, chapter 10, sections 226 to 255. Text checked through <a href="https://github.com/BetaNYC/nyc-charter-laws-rules">BetaNYC's open copy</a>, which is not the official text.</p>
+</div></details></aside>
+<aside class="side ai" aria-label="AI comments on Data Access"><details id="aibox"><summary>AI comments on Data Access</summary><div class="in">
+  <p class="by">An AI agent drafted this text in December 2026, after collecting and checking the data for this tool. It describes the sources as they stood then.</p>
+  <h3>Where sources disagree</h3>
+  <p>New York City publishes extensive budget data, and most of this tool depends on it. Some sources conflict, and a reader could reach a wrong total without any warning.</p>
+  <p>The City's open data lists about $2.0 billion of the fiscal year 2022 <a href="https://data.cityofnewyork.us/d/2cmn-uidm">capital plan</a> under 2021. The <a href="https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-10-21a.pdf">printed plan</a> has the correct amount. In the <a href="https://data.cityofnewyork.us/d/mwzb-yiwb">expense budget</a> file for 2027, the column named "adopted budget" holds the 2026 budget. <a href="https://www.checkbooknyc.com/">Checkbook NYC</a> lists school construction payments twice. From 2012 to 2020, its capital payments also run up to 9 percent below the <a href="https://data.cityofnewyork.us/d/hukm-snmq">Independent Budget Office</a> totals.</p>
+  <h3>What is hard to find</h3>
+  <p>The City's yearly targets for capital commitments were found only in printed reports. So were the capital plans adopted before 2016. No comparable savings data was found for 2013 to 2018. No single file was found that gives net City spending for every year after 2017. No dataset marks which costs are required by law. Capital commitments for fiscal year 2026 had not been posted by December 28, 2026.</p>
+  <p>Data on individual projects is also incomplete. In December 2025, the <a href="https://comptroller.nyc.gov/wp-content/uploads/documents/Capital-Data-Fiscal-Note-12.5.25.pdf">City Comptroller</a> reported that the Capital Projects Dashboard held 58.1 percent of planned commitments.</p>
+  <h3>What the City could do</h3>
+  <p>The City could correct the 2021 and 2022 capital records and rename the budget columns. It could add its commitment targets and older capital plans to open data. One yearly table could show net spending, revenue, capital commitments and capital payments, with a note on how each is counted. A list of changed agency and budget codes would let the public follow a program over time. Each required cost could cite the law or contract behind it.</p>
+</div></details></aside>
+</div>
+</div>
+
+<section class="method" id="method"><div class="wrap">
+  <h2>How the figures were made</h2>
+  <div class="cols">
+    <div><h3>Total spending</h3><p>Totals exclude payments from one City agency to another, so no dollar is counted twice. Actual spending comes from OMB's <a href="https://data.cityofnewyork.us/d/7yay-m4ae">expense actuals</a> and <a href="https://data.cityofnewyork.us/d/x5tk-fa54">executive budget plan</a>. For fiscal years 2018 to 2020 and 2022 onward, it is <a href="https://data.cityofnewyork.us/d/qbvv-9nzz">City revenue</a> less the change in the General Fund balance. That method matches published spending within $1 million in every year from 2002 to 2017.</p><p id="auditnote"></p></div>
+    <div><h3>Agency figures</h3><p>Agency amounts include payments from other City agencies, because the published actuals do too. They therefore add to more than the citywide total. Pensions, debt service and some benefits are budgeted centrally and do not appear under the agencies whose staff or projects they support.</p></div>
+    <div><h3>Cost groups</h3><p>No City dataset marks a cost as legally required. The groups follow two lists in the <a href="https://www.osc.ny.gov/files/reports/osdc/pdf/report-8-2024.pdf">State Comptroller's Report 8-2024</a>. Costs this tool added to those lists are labeled, with the law or court case behind each one. Some services in the more flexible group are also required by law.</p><p id="oscnote"></p></div>
+    <div><h3>Inflation</h3><p id="cpinote"></p></div>
+    <div><h3>Where the Planned line comes from</h3><p>From 2017 onward, the Planned line on the Capital budget tab uses the City's <a href="https://data.cityofnewyork.us/d/2cmn-uidm">open data on capital plans</a>. Open data does not go back further. The totals for 2004 to 2016 come from the reports the City printed each autumn, which are linked under the capital chart. The figures for 2021 and 2022 also come from those reports. Open data lists about $2 billion of the 2022 plan under 2021.</p><p>No autumn plan for 2002 or 2003 was found online. That gap is missing data, and does not mean that nothing was planned. Lines for a single type of project start in 2017, because the earlier totals used here are citywide.</p></div>
+    <div><h3>Capital payments</h3><p>Payments through fiscal year 2010 come from the <a href="https://data.cityofnewyork.us/d/hukm-snmq">Independent Budget Office</a>. Later years come from <a href="https://www.checkbooknyc.com/">Checkbook NYC</a> and cover capital contracts only. They exclude City staff time charged to projects, which may explain why they run up to 9 percent below the Independent Budget Office total from 2012 to 2020. School Construction Authority payments are counted once, under schools.</p></div>
+    <div><h3>What is missing</h3><p>By project type, capital payments begin in fiscal year 2011 and authorized plans in 2017. Citywide plan totals begin in 2004. Budget detail below the agency level begins in 2016. Names and codes change between years, so a program that shows zero may have moved to another line.</p></div>
+    <div><h3>Checks and updates</h3><p id="checks"></p></div>
+    <div><h3>Preparation</h3><p>Build Upstream Solutions prepared this tool with the assistance of an AI agent. The tool updates automatically when new data are published, which happens at least once a year. A human does not check the figures after each update. This is an independent analysis and is not a publication of the City of New York. Code and data are in the <a href="https://github.com/robertfholbrook-creator/NYC-Budget-Over-Time">public repository</a>.</p></div>
+  </div>
+</div></section>
+<section class="suggest" aria-labelledby="suggest-h"><div class="wrap"><div class="box">
+  <div><h2 id="suggest-h">Suggest an improvement</h2><p>Spotted something wrong, or have an idea that would make this tool more useful? Send it to Build Upstream Solutions at <a href="mailto:rob@buildupstreamsolutions.com?subject=Suggestion%3A%20NYC%20budget%20over%20time">rob@buildupstreamsolutions.com</a>.</p></div>
+  <a class="send" href="mailto:rob@buildupstreamsolutions.com?subject=Suggestion%3A%20NYC%20budget%20over%20time">Email a suggestion <span aria-hidden="true">&rarr;</span></a>
+</div></div></section>
+<footer><div class="wrap"><div><img src="assets/build-upstream-horizontal-palladian.svg" alt="Build Upstream Solutions" width="250" height="40"><p>A land use and policy consultancy in New York City.</p></div><p><a href="https://buildupstreamsolutions.com/#toolbox" target="_top">More tools in the Toolbox</a></p></div></footer>
+<div id="tip" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

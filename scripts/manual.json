@@ -1,0 +1,790 @@
+{
+ "capital_targets": {
+  "2004": {
+   "target": 6152,
+   "source": [
+    "Capital Commitment Plan, September 2003",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_03a.pdf"
+   ]
+  },
+  "2005": {
+   "target": 9685,
+   "source": [
+    "Capital Commitment Plan, September 2004",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_04a.pdf"
+   ]
+  },
+  "2006": {
+   "target": 10959,
+   "source": [
+    "Capital Commitment Plan, September 2005",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_05a.pdf"
+   ]
+  },
+  "2007": {
+   "target": 13244,
+   "source": [
+    "Capital Commitment Plan, September 2006",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_06a.pdf"
+   ]
+  },
+  "2008": {
+   "target": 14626,
+   "source": [
+    "Capital Commitment Plan, October 2007",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/com10_07a.pdf"
+   ]
+  },
+  "2009": {
+   "target": 14803,
+   "source": [
+    "Capital Commitment Plan, November 2008",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp11_08a.pdf"
+   ]
+  },
+  "2010": {
+   "target": 14499,
+   "source": [
+    "Capital Commitment Plan, September 2009",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_09a.pdf"
+   ]
+  },
+  "2011": {
+   "target": 12057,
+   "source": [
+    "Capital Commitment Plan, September 2010",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_10a.pdf"
+   ]
+  },
+  "2012": {
+   "target": 12464,
+   "source": [
+    "Capital Commitment Plan, September 2011",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_11a.pdf"
+   ]
+  },
+  "2013": {
+   "target": 13558,
+   "source": [
+    "Capital Commitment Plan, October 2012",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_12a.pdf"
+   ]
+  },
+  "2014": {
+   "target": 15976,
+   "source": [
+    "Capital Commitment Plan, October 2013",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_13a.pdf"
+   ]
+  },
+  "2015": {
+   "target": 13873,
+   "source": [
+    "Capital Commitment Plan, October 2014",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_14a.pdf"
+   ]
+  },
+  "2016": {
+   "target": 11932,
+   "source": [
+    "Capital Commitment Plan, September 2015",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_15a.pdf"
+   ]
+  },
+  "2017": {
+   "target": 14504,
+   "source": [
+    "Capital Commitment Plan, October 2016",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_16a.pdf"
+   ]
+  },
+  "2018": {
+   "target": 18158,
+   "source": [
+    "Capital Commitment Plan, November 2017",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-11-17a.pdf"
+   ]
+  },
+  "2019": {
+   "target": 14752,
+   "source": [
+    "Capital Commitment Plan, October 2018",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-10-18a.pdf"
+   ]
+  },
+  "2020": {
+   "target": 14144,
+   "source": [
+    "Capital Commitment Plan, October 2019",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-10-19a.pdf"
+   ]
+  },
+  "2021": {
+   "target": 12956,
+   "source": [
+    "Capital Commitment Plan, November 2020",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-11-20a.pdf"
+   ]
+  },
+  "2022": {
+   "target": 15659,
+   "source": [
+    "Capital Commitment Plan, October 2021",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-10-21a.pdf"
+   ]
+  },
+  "2023": {
+   "target": 15596,
+   "source": [
+    "Capital Commitment Plan, September 2022",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-09-22a.pdf"
+   ]
+  },
+  "2024": {
+   "target": 15940,
+   "source": [
+    "Capital Commitment Plan, September 2023",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp-09-23a.pdf"
+   ]
+  },
+  "2025": {
+   "target": 19628,
+   "source": [
+    "Capital Commitment Plan, September 2024",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/fy25/ccp-09-24a.pdf"
+   ]
+  },
+  "2026": {
+   "target": 22538,
+   "source": [
+    "Capital Commitment Plan, September 2025",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/fy26/ccp-09-25a.pdf"
+   ]
+  },
+  "2027": {
+   "target": 26512,
+   "source": [
+    "Capital Commitment Plan, September 2026",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/fy27/ccp-09-26a.pdf"
+   ]
+  }
+ },
+ "printed_plans": {
+  "2004": {
+   "plan": 8854,
+   "source": [
+    "Capital Commitment Plan, September 2003",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_03a.pdf"
+   ]
+  },
+  "2005": {
+   "plan": 13505,
+   "source": [
+    "Capital Commitment Plan, September 2004",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_04a.pdf"
+   ]
+  },
+  "2006": {
+   "plan": 15236,
+   "source": [
+    "Capital Commitment Plan, September 2005",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_05a.pdf"
+   ]
+  },
+  "2007": {
+   "plan": 18498,
+   "source": [
+    "Capital Commitment Plan, September 2006",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_06a.pdf"
+   ]
+  },
+  "2008": {
+   "plan": 20312,
+   "source": [
+    "Capital Commitment Plan, October 2007",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/com10_07a.pdf"
+   ]
+  },
+  "2009": {
+   "plan": 19261,
+   "source": [
+    "Capital Commitment Plan, November 2008",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp11_08a.pdf"
+   ]
+  },
+  "2010": {
+   "plan": 19041,
+   "source": [
+    "Capital Commitment Plan, September 2009",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_09a.pdf"
+   ]
+  },
+  "2011": {
+   "plan": 15931,
+   "source": [
+    "Capital Commitment Plan, September 2010",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_10a.pdf"
+   ]
+  },
+  "2012": {
+   "plan": 16095,
+   "source": [
+    "Capital Commitment Plan, September 2011",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_11a.pdf"
+   ]
+  },
+  "2013": {
+   "plan": 17915,
+   "source": [
+    "Capital Commitment Plan, October 2012",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_12a.pdf"
+   ]
+  },
+  "2014": {
+   "plan": 20861,
+   "source": [
+    "Capital Commitment Plan, October 2013",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_13a.pdf"
+   ]
+  },
+  "2015": {
+   "plan": 17813,
+   "source": [
+    "Capital Commitment Plan, October 2014",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp_10_14a.pdf"
+   ]
+  },
+  "2016": {
+   "plan": 16149,
+   "source": [
+    "Capital Commitment Plan, September 2015",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/ccp/ccp9_15a.pdf"
+   ]
+  }
+ },
+ "printed_by_type": {
+  "note": "Thousands of dollars, Volume 1, section IV. Used in place of open data, where about $2.04 billion of the October 2021 plan is filed under the November 2020 plan.",
+  "2021": {
+   "AG": 4118,
+   "BR": 18702,
+   "C": 407658,
+   "CO": 237215,
+   "CS": 81298,
+   "DP": 469996,
+   "E": 2951751,
+   "ED": 812735,
+   "EP": 86477,
+   "F": 185605,
+   "FA": 57862,
+   "HA": 1578718,
+   "HB": 252901,
+   "HD": 977855,
+   "HH": 73144,
+   "HL": 152881,
+   "HN": 93237,
+   "HO": 731083,
+   "HR": 74385,
+   "HW": 777346,
+   "L": 15,
+   "LB": 39264,
+   "LN": 142195,
+   "LQ": 63508,
+   "MT": 69284,
+   "P": 761118,
+   "PO": 355183,
+   "PU": 939691,
+   "PV": 248127,
+   "PW": 370574,
+   "RE": 598,
+   "S": 328139,
+   "SE": 611219,
+   "ST": 0,
+   "T": 1287191,
+   "TD": 31798,
+   "TF": 175955,
+   "W": 507429,
+   "WM": 537824,
+   "WP": 951123
+  },
+  "2022": {
+   "AG": 13233,
+   "BR": 415744,
+   "C": 828086,
+   "CO": 254143,
+   "CS": 184625,
+   "DP": 420567,
+   "E": 5231633,
+   "ED": 1283930,
+   "EP": 55767,
+   "F": 222957,
+   "FA": 80187,
+   "HA": 1032243,
+   "HB": 486537,
+   "HD": 1521768,
+   "HH": 77436,
+   "HL": 363107,
+   "HN": 114904,
+   "HO": 1087481,
+   "HR": 134102,
+   "HW": 877066,
+   "L": 1000,
+   "LB": 50508,
+   "LN": 150206,
+   "LQ": 31696,
+   "MT": 67338,
+   "P": 1013337,
+   "PO": 349346,
+   "PU": 1543837,
+   "PV": 197498,
+   "PW": 393157,
+   "RE": 7681,
+   "S": 212870,
+   "SE": 693583,
+   "T": 752828,
+   "TD": 31760,
+   "TF": 145752,
+   "W": 77615,
+   "WM": 287983,
+   "WP": 1208619
+  }
+ },
+ "authorized_check": {
+  "2017": 19242,
+  "2018": 24441,
+  "2019": 20389,
+  "2020": 19415,
+  "2021": 17445,
+  "2022": 21902,
+  "2023": 22116,
+  "2024": 22475,
+  "2025": 27574,
+  "2026": 31356,
+  "2027": 33780
+ },
+ "capital_budget_check": {
+  "2027": 29101
+ },
+ "net_check": {
+  "2026": 115907310,
+  "2027": 125841593
+ },
+ "peg_tables": [
+  {
+   "id": "20100128",
+   "label": "January 2010 plan",
+   "fy": 2010,
+   "total": [
+    -484480,
+    -1115917
+   ],
+   "source": [
+    "OMB, January 2010 agency programs",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/jan10_peg.pdf"
+   ],
+   "rows": {
+    "Police": [
+     -27200,
+     -128038
+    ],
+    "Fire": [
+     -2756,
+     -19502
+    ],
+    "Correction": [
+     -21441,
+     -51885
+    ],
+    "Sanitation": [
+     -29031,
+     -62729
+    ],
+    "Children's Services": [
+     -31211,
+     -51867
+    ],
+    "Social Services": [
+     -28570,
+     -55800
+    ],
+    "Homeless Services": [
+     -8593,
+     -22068
+    ],
+    "Youth and Community Development": [
+     -9435,
+     -13974
+    ],
+    "Health and Mental Hygiene": [
+     -17510,
+     -33909
+    ],
+    "Housing Preservation and Development": [
+     -2461,
+     -4450
+    ],
+    "Finance": [
+     -9182,
+     -21528
+    ],
+    "Transportation": [
+     -21864,
+     -42991
+    ],
+    "Parks and Recreation": [
+     -7044,
+     -33816
+    ],
+    "Libraries": [
+     -12917,
+     -22066
+    ],
+    "Cultural Affairs": [
+     -6367,
+     -10512
+    ],
+    "Citywide Administrative Services": [
+     -17749,
+     -18480
+    ],
+    "All other agencies": [
+     -105065,
+     -126334
+    ],
+    "Education": [
+     -113182,
+     -316824
+    ],
+    "City University": [
+     -9464,
+     -15416
+    ],
+    "Health + Hospitals": [
+     -3438,
+     -8209
+    ],
+    "Procurement savings": [
+     0,
+     -55519
+    ]
+   }
+  },
+  {
+   "id": "20110217",
+   "label": "February 2011 plan",
+   "fy": 2011,
+   "total": [
+    -585401,
+    -1001992
+   ],
+   "source": [
+    "OMB, February 2011 agency programs",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/feb11_peg.pdf"
+   ],
+   "rows": {
+    "Police": [
+     -43058,
+     -67080
+    ],
+    "Fire": [
+     -7909,
+     -35896
+    ],
+    "Correction": [
+     -4909,
+     -9904
+    ],
+    "Sanitation": [
+     -25130,
+     -75996
+    ],
+    "Children's Services": [
+     -26191,
+     -38059
+    ],
+    "Social Services": [
+     -51405,
+     -33237
+    ],
+    "Homeless Services": [
+     -934,
+     -17969
+    ],
+    "Youth and Community Development": [
+     -9151,
+     -13601
+    ],
+    "Health and Mental Hygiene": [
+     -21963,
+     -32717
+    ],
+    "Housing Preservation and Development": [
+     -3673,
+     -5206
+    ],
+    "Finance": [
+     -6509,
+     -26121
+    ],
+    "Transportation": [
+     -24664,
+     -40741
+    ],
+    "Parks and Recreation": [
+     4938,
+     -35683
+    ],
+    "Libraries": [
+     -16671,
+     -19694
+    ],
+    "Cultural Affairs": [
+     -8120,
+     -8837
+    ],
+    "Citywide Administrative Services": [
+     -13590,
+     -17032
+    ],
+    "All other agencies": [
+     -93467,
+     -93680
+    ],
+    "Education": [
+     -220587,
+     -350048
+    ],
+    "City University": [
+     -9020,
+     -16157
+    ],
+    "Health + Hospitals": [
+     -3388,
+     -8815
+    ],
+    "Procurement savings": [
+     0,
+     -55519
+    ]
+   }
+  },
+  {
+   "id": "20120202",
+   "label": "February 2012 plan",
+   "fy": 2012,
+   "total": [
+    -464665,
+    -1019147
+   ],
+   "source": [
+    "OMB, February 2012 agency programs",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/feb12_peg.pdf"
+   ],
+   "rows": {
+    "Police": [
+     -8296,
+     -74613
+    ],
+    "Fire": [
+     -16741,
+     -38036
+    ],
+    "Correction": [
+     -13369,
+     -16569
+    ],
+    "Sanitation": [
+     -14365,
+     -53953
+    ],
+    "Children's Services": [
+     -57170,
+     -7898
+    ],
+    "Social Services": [
+     -41641,
+     -10038
+    ],
+    "Homeless Services": [
+     -2156,
+     -9901
+    ],
+    "Youth and Community Development": [
+     -3433,
+     -8991
+    ],
+    "Health and Mental Hygiene": [
+     -8038,
+     -23455
+    ],
+    "Housing Preservation and Development": [
+     -4361,
+     -3512
+    ],
+    "Finance": [
+     -7965,
+     -43506
+    ],
+    "Transportation": [
+     -12322,
+     -28490
+    ],
+    "Parks and Recreation": [
+     -2687,
+     -21719
+    ],
+    "Libraries": [
+     -6067,
+     -13157
+    ],
+    "Cultural Affairs": [
+     -3056,
+     -6059
+    ],
+    "Citywide Administrative Services": [
+     -17067,
+     -3395
+    ],
+    "All other agencies": [
+     -42822,
+     -66052
+    ],
+    "Education": [
+     -147012,
+     -301212
+    ],
+    "Health + Hospitals": [
+     0,
+     -4265
+    ],
+    "Debt service": [
+     -56097,
+     -228807
+    ],
+    "Procurement savings": [
+     0,
+     -55519
+    ]
+   }
+  },
+  {
+   "id": "20130129",
+   "label": "January 2013 plan",
+   "fy": 2013,
+   "total": [
+    -539667,
+    -1000215
+   ],
+   "source": [
+    "OMB, January 2013 agency programs",
+    "https://www.nyc.gov/assets/omb/downloads/pdf/jan13_peg.pdf"
+   ],
+   "rows": {
+    "Police": [
+     -22333,
+     -21320
+    ],
+    "Fire": [
+     -13776,
+     -9741
+    ],
+    "Correction": [
+     -28116,
+     -41362
+    ],
+    "Sanitation": [
+     -910,
+     -75724
+    ],
+    "Children's Services": [
+     -72267,
+     -46558
+    ],
+    "Social Services": [
+     -43482,
+     -45956
+    ],
+    "Homeless Services": [
+     -3423,
+     -12178
+    ],
+    "Youth and Community Development": [
+     -9408,
+     -10000
+    ],
+    "Health and Mental Hygiene": [
+     -15938,
+     -28142
+    ],
+    "Housing Preservation and Development": [
+     -3523,
+     -5646
+    ],
+    "Finance": [
+     -16650,
+     -19105
+    ],
+    "Transportation": [
+     -25509,
+     -45375
+    ],
+    "Libraries": [
+     -4103,
+     -16722
+    ],
+    "Cultural Affairs": [
+     -6040,
+     -8092
+    ],
+    "Citywide Administrative Services": [
+     -17080,
+     -16610
+    ],
+    "All other agencies": [
+     -105515,
+     -69716
+    ],
+    "Education": [
+     -122303,
+     -297997
+    ],
+    "Debt service": [
+     -29291,
+     -229971
+    ]
+   }
+  }
+ ],
+ "audited": {
+  "note": "Annual Comprehensive Financial Report, General Fund, thousands of dollars. change = change in fund balance. spending = total revenues + bonds issued + transfer from debt service fund - change. FY2026 spending is Schedule G4, total expenditures and transfers. taxes = Total Taxes in the General Fund ten-year revenue table (page 406 of the FY2026 report).",
+  "2022": {
+   "change": 1303817,
+   "spending": 105873974,
+   "taxes": 69596880,
+   "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/ACFR-2023.pdf"
+  },
+  "2023": {
+   "change": 60542,
+   "spending": 108129021,
+   "taxes": 73436777,
+   "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/ACFR-2023.pdf"
+  },
+  "2024": {
+   "change": -158750,
+   "spending": 112928759,
+   "taxes": 74176730,
+   "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/ACFR-2025-7-28-2026.pdf"
+  },
+  "2025": {
+   "change": -30455,
+   "spending": 117648132,
+   "taxes": 80315460,
+   "url": "https://comptroller.nyc.gov/wp-content/uploads/documents/ACFR-2025-7-28-2026.pdf"
+  },
+  "2026": {
+   "change": -962817,
+   "spending": 124793960,
+   "taxes": 86231464,
+   "url": "https://comptroller.nyc.gov/wp-content/uploads/2026/11/Full-Blue-Book-ACFR-FY-2026-1.pdf"
+  }
+ }
+}

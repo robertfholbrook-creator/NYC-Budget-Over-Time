@@ -1,0 +1,10 @@
+# Downloads, rebuilt by the scripts
+data/raw/
+__pycache__/
+
+# Internal notes and working files
+PROJECT_NOTES.md
+HOSTING.md
+research/
+tool-tile/
+.claude/
