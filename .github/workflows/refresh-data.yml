@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
 concurrency: refresh
 jobs:
   refresh:
@@ -22,6 +23,8 @@ jobs:
       - name: Build and check
         run: python scripts/build_data.py
       - name: Publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add docs/data data/processed
           if git diff --cached --quiet; then echo "No new figures"; exit 0; fi
@@ -29,3 +32,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh budget data"
           git push
+          # GitHub does not rebuild the live page for commits made by a workflow, so ask for it.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
