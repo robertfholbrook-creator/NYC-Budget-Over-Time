@@ -22,11 +22,13 @@ jobs:
         run: python scripts/fetch_checkbook.py
       - name: Build and check
         run: python scripts/build_data.py
+      - name: Update the yearly table in the README
+        run: python scripts/update_readme.py
       - name: Publish changes
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add docs/data data/processed
+          git add docs/data data/processed README.md
           if git diff --cached --quiet; then echo "No new figures"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
